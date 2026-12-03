@@ -210,6 +210,11 @@ ret
 <img width="1486" height="1026" alt="Screenshot 2026-11-18 083030" src="https://github.com/user-attachments/assets/af1c86fa-ae41-49f3-a5ed-f6c746fe90cf" />
 
 
+## Hands-On Calculation:
+
+<img width="1014" height="1600" alt="calculation" src="https://github.com/user-attachments/assets/6fe9f5b5-9027-4938-a33d-b8aa29efb47e" />
+
+
 ## Result :
 Thus the execution of ALP on fundamental arithmetic and logical operations was executed successfully 
 
